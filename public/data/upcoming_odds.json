@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-11-28T18:42:02.717887+00:00",
+    "generated_at": "2026-11-29T19:01:40.970807+00:00",
     "engine_status": "multisource_active",
-    "fixture_count": 14
+    "fixture_count": 16
   },
   "fixtures": [
     {
@@ -458,345 +458,6 @@
       }
     },
     {
-      "fixture_id": "espn_401933737",
-      "league": "MLS",
-      "kickoff_iso": "2026-11-28T17:30Z",
-      "home_team": "Charlotte FC",
-      "away_team": "Chicago Fire FC",
-      "home_color": "#1A85C8",
-      "away_color": "#0891B2",
-      "home_emoji": "\ud83d\udc51",
-      "away_emoji": "\u26bd",
-      "home_score": 1,
-      "away_score": 0,
-      "status": "STATUS_HALFTIME",
-      "is_completed": false,
-      "model_markets": {
-        "home_xg": 1.1,
-        "away_xg": 1.56,
-        "moneyline": {
-          "home": {
-            "prob": 25.3,
-            "fair_american": "+295"
-          },
-          "draw": {
-            "prob": 28.5,
-            "fair_american": "+250"
-          },
-          "away": {
-            "prob": 46.2,
-            "fair_american": "+117"
-          }
-        },
-        "tie_no_bet": {
-          "home": {
-            "prob": 35.4,
-            "fair_american": "+182"
-          },
-          "away": {
-            "prob": 64.6,
-            "fair_american": "-182"
-          }
-        },
-        "totals": {
-          "over_1_5": {
-            "prob": 75.8,
-            "fair_american": "-313"
-          },
-          "under_1_5": {
-            "prob": 24.2,
-            "fair_american": "+313"
-          },
-          "over_2_5": {
-            "prob": 49.3,
-            "fair_american": "+103"
-          },
-          "under_2_5": {
-            "prob": 50.7,
-            "fair_american": "-103"
-          },
-          "over_3_5": {
-            "prob": 27.3,
-            "fair_american": "+267"
-          },
-          "under_3_5": {
-            "prob": 72.7,
-            "fair_american": "-267"
-          }
-        },
-        "spread": {
-          "home_minus_1_5": {
-            "prob": 10.3,
-            "fair_american": "+871"
-          },
-          "away_plus_1_5": {
-            "prob": 89.7,
-            "fair_american": "-871"
-          }
-        },
-        "player_props": [
-          {
-            "player_name": "Key Attacker (Cha)",
-            "team": "Charlotte FC",
-            "anytime_goalscorer": {
-              "prob": 28.1,
-              "fair_american": "+256"
-            },
-            "anytime_assist": {
-              "prob": 19.7,
-              "fair_american": "+406"
-            },
-            "shots_over_25": {
-              "prob": 37.7,
-              "fair_american": "+165"
-            }
-          },
-          {
-            "player_name": "Key Attacker (Chi)",
-            "team": "Chicago Fire FC",
-            "anytime_goalscorer": {
-              "prob": 37.4,
-              "fair_american": "+168"
-            },
-            "anytime_assist": {
-              "prob": 26.8,
-              "fair_american": "+273"
-            },
-            "shots_over_25": {
-              "prob": 60.3,
-              "fair_american": "-152"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "fixture_id": "espn_401933724",
-      "league": "MLS",
-      "kickoff_iso": "2026-11-28T19:30Z",
-      "home_team": "Houston Dynamo FC",
-      "away_team": "San Jose Earthquakes",
-      "home_color": "#FF6B00",
-      "away_color": "#0051BA",
-      "home_emoji": "\u26a1",
-      "away_emoji": "\u26a1",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
-      "model_markets": {
-        "home_xg": 1.81,
-        "away_xg": 0.85,
-        "moneyline": {
-          "home": {
-            "prob": 58.3,
-            "fair_american": "-140"
-          },
-          "draw": {
-            "prob": 25.8,
-            "fair_american": "+288"
-          },
-          "away": {
-            "prob": 16.0,
-            "fair_american": "+526"
-          }
-        },
-        "tie_no_bet": {
-          "home": {
-            "prob": 78.5,
-            "fair_american": "-364"
-          },
-          "away": {
-            "prob": 21.5,
-            "fair_american": "+364"
-          }
-        },
-        "totals": {
-          "over_1_5": {
-            "prob": 75.5,
-            "fair_american": "-309"
-          },
-          "under_1_5": {
-            "prob": 24.5,
-            "fair_american": "+309"
-          },
-          "over_2_5": {
-            "prob": 49.1,
-            "fair_american": "+104"
-          },
-          "under_2_5": {
-            "prob": 50.9,
-            "fair_american": "-104"
-          },
-          "over_3_5": {
-            "prob": 26.9,
-            "fair_american": "+272"
-          },
-          "under_3_5": {
-            "prob": 73.1,
-            "fair_american": "-272"
-          }
-        },
-        "spread": {
-          "home_minus_1_5": {
-            "prob": 34.2,
-            "fair_american": "+193"
-          },
-          "away_plus_1_5": {
-            "prob": 65.8,
-            "fair_american": "-193"
-          }
-        },
-        "player_props": [
-          {
-            "player_name": "Key Attacker (Hou)",
-            "team": "Houston Dynamo FC",
-            "anytime_goalscorer": {
-              "prob": 41.9,
-              "fair_american": "+139"
-            },
-            "anytime_assist": {
-              "prob": 30.4,
-              "fair_american": "+229"
-            },
-            "shots_over_25": {
-              "prob": 70.1,
-              "fair_american": "-234"
-            }
-          },
-          {
-            "player_name": "Key Attacker (San)",
-            "team": "San Jose Earthquakes",
-            "anytime_goalscorer": {
-              "prob": 22.5,
-              "fair_american": "+344"
-            },
-            "anytime_assist": {
-              "prob": 15.6,
-              "fair_american": "+540"
-            },
-            "shots_over_25": {
-              "prob": 24.3,
-              "fair_american": "+312"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "fixture_id": "espn_401933723",
-      "league": "MLS",
-      "kickoff_iso": "2026-11-28T21:30Z",
-      "home_team": "Philadelphia Union",
-      "away_team": "New England Revolution",
-      "home_color": "#002D55",
-      "away_color": "#0A2240",
-      "home_emoji": "\ud83d\udd14",
-      "away_emoji": "\ud83c\udfa9",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
-      "model_markets": {
-        "home_xg": 1.24,
-        "away_xg": 1.42,
-        "moneyline": {
-          "home": {
-            "prob": 31.3,
-            "fair_american": "+220"
-          },
-          "draw": {
-            "prob": 29.3,
-            "fair_american": "+242"
-          },
-          "away": {
-            "prob": 39.5,
-            "fair_american": "+153"
-          }
-        },
-        "tie_no_bet": {
-          "home": {
-            "prob": 44.2,
-            "fair_american": "+126"
-          },
-          "away": {
-            "prob": 55.8,
-            "fair_american": "-126"
-          }
-        },
-        "totals": {
-          "over_1_5": {
-            "prob": 75.9,
-            "fair_american": "-315"
-          },
-          "under_1_5": {
-            "prob": 24.1,
-            "fair_american": "+315"
-          },
-          "over_2_5": {
-            "prob": 49.4,
-            "fair_american": "+102"
-          },
-          "under_2_5": {
-            "prob": 50.6,
-            "fair_american": "-102"
-          },
-          "over_3_5": {
-            "prob": 27.3,
-            "fair_american": "+266"
-          },
-          "under_3_5": {
-            "prob": 72.7,
-            "fair_american": "-266"
-          }
-        },
-        "spread": {
-          "home_minus_1_5": {
-            "prob": 13.9,
-            "fair_american": "+622"
-          },
-          "away_plus_1_5": {
-            "prob": 86.1,
-            "fair_american": "-622"
-          }
-        },
-        "player_props": [
-          {
-            "player_name": "Key Attacker (Phi)",
-            "team": "Philadelphia Union",
-            "anytime_goalscorer": {
-              "prob": 31.1,
-              "fair_american": "+222"
-            },
-            "anytime_assist": {
-              "prob": 22.0,
-              "fair_american": "+355"
-            },
-            "shots_over_25": {
-              "prob": 45.1,
-              "fair_american": "+122"
-            }
-          },
-          {
-            "player_name": "Key Attacker (New)",
-            "team": "New England Revolution",
-            "anytime_goalscorer": {
-              "prob": 34.7,
-              "fair_american": "+188"
-            },
-            "anytime_assist": {
-              "prob": 24.7,
-              "fair_american": "+304"
-            },
-            "shots_over_25": {
-              "prob": 54.0,
-              "fair_american": "-117"
-            }
-          }
-        ]
-      }
-    },
-    {
       "fixture_id": "espn_401878603",
       "league": "USL Super League",
       "kickoff_iso": "2026-11-28T23:00Z",
@@ -807,9 +468,9 @@
       "home_emoji": "\ud83c\udf09",
       "away_emoji": "\ud83d\udc0e",
       "home_score": 0,
-      "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
+      "away_score": 2,
+      "status": "STATUS_FULL_TIME",
+      "is_completed": true,
       "model_markets": {
         "home_xg": 0.7,
         "away_xg": 1.96,
@@ -919,10 +580,10 @@
       "away_color": "#002D62",
       "home_emoji": "\u26bd",
       "away_emoji": "\ud83e\udd20",
-      "home_score": 0,
+      "home_score": 3,
       "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
+      "status": "STATUS_FULL_TIME",
+      "is_completed": true,
       "model_markets": {
         "home_xg": 2.02,
         "away_xg": 0.64,
@@ -1033,9 +694,9 @@
       "home_emoji": "\u26bd",
       "away_emoji": "\u26bd",
       "home_score": 0,
-      "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
+      "away_score": 2,
+      "status": "STATUS_FULL_TIME",
+      "is_completed": true,
       "model_markets": {
         "home_xg": 1.75,
         "away_xg": 0.91,
@@ -1146,9 +807,9 @@
       "home_emoji": "\ud83c\udf34",
       "away_emoji": "\u26bd",
       "home_score": 0,
-      "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
+      "away_score": 2,
+      "status": "STATUS_FULL_TIME",
+      "is_completed": true,
       "model_markets": {
         "home_xg": 1.79,
         "away_xg": 0.87,
@@ -1249,44 +910,835 @@
       }
     },
     {
-      "fixture_id": "espn_401933722",
+      "fixture_id": "espn_401933719",
       "league": "MLS",
-      "kickoff_iso": "2026-11-28T23:30Z",
-      "home_team": "FC Cincinnati",
-      "away_team": "Nashville SC",
-      "home_color": "#F05A22",
-      "away_color": "#ECE81A",
-      "home_emoji": "\ud83e\udd81",
-      "away_emoji": "\ud83c\udfb8",
+      "kickoff_iso": "2026-12-03T00:00Z",
+      "home_team": "New England Revolution",
+      "away_team": "Philadelphia Union",
+      "home_color": "#0A2240",
+      "away_color": "#002D55",
+      "home_emoji": "\ud83c\udfa9",
+      "away_emoji": "\ud83d\udd14",
       "home_score": 0,
       "away_score": 0,
       "status": "STATUS_SCHEDULED",
       "is_completed": false,
       "model_markets": {
-        "home_xg": 1.16,
-        "away_xg": 1.5,
+        "home_xg": 2.09,
+        "away_xg": 0.57,
         "moneyline": {
           "home": {
-            "prob": 27.8,
-            "fair_american": "+260"
+            "prob": 71.3,
+            "fair_american": "-248"
+          },
+          "draw": {
+            "prob": 20.7,
+            "fair_american": "+382"
+          },
+          "away": {
+            "prob": 7.9,
+            "fair_american": "+1158"
+          }
+        },
+        "tie_no_bet": {
+          "home": {
+            "prob": 90.0,
+            "fair_american": "-897"
+          },
+          "away": {
+            "prob": 10.0,
+            "fair_american": "+897"
+          }
+        },
+        "totals": {
+          "over_1_5": {
+            "prob": 75.0,
+            "fair_american": "-300"
+          },
+          "under_1_5": {
+            "prob": 25.0,
+            "fair_american": "+300"
+          },
+          "over_2_5": {
+            "prob": 48.6,
+            "fair_american": "+106"
+          },
+          "under_2_5": {
+            "prob": 51.4,
+            "fair_american": "-106"
+          },
+          "over_3_5": {
+            "prob": 26.2,
+            "fair_american": "+281"
+          },
+          "under_3_5": {
+            "prob": 73.8,
+            "fair_american": "-281"
+          }
+        },
+        "spread": {
+          "home_minus_1_5": {
+            "prob": 46.7,
+            "fair_american": "+114"
+          },
+          "away_plus_1_5": {
+            "prob": 53.3,
+            "fair_american": "-114"
+          }
+        },
+        "player_props": [
+          {
+            "player_name": "Key Attacker (New)",
+            "team": "New England Revolution",
+            "anytime_goalscorer": {
+              "prob": 46.6,
+              "fair_american": "+115"
+            },
+            "anytime_assist": {
+              "prob": 34.2,
+              "fair_american": "+193"
+            },
+            "shots_over_25": {
+              "prob": 78.7,
+              "fair_american": "-370"
+            }
+          },
+          {
+            "player_name": "Key Attacker (Phi)",
+            "team": "Philadelphia Union",
+            "anytime_goalscorer": {
+              "prob": 15.7,
+              "fair_american": "+536"
+            },
+            "anytime_assist": {
+              "prob": 10.8,
+              "fair_american": "+828"
+            },
+            "shots_over_25": {
+              "prob": 10.8,
+              "fair_american": "+828"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "espn_401933720",
+      "league": "MLS",
+      "kickoff_iso": "2026-12-03T00:30Z",
+      "home_team": "Inter Miami CF",
+      "away_team": "Columbus Crew",
+      "home_color": "#F7B5CD",
+      "away_color": "#FED100",
+      "home_emoji": "\ud83e\udda9",
+      "away_emoji": "\ud83d\udc77",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "STATUS_CANCELED",
+      "is_completed": false,
+      "model_markets": {
+        "home_xg": 1.82,
+        "away_xg": 0.84,
+        "moneyline": {
+          "home": {
+            "prob": 58.7,
+            "fair_american": "-142"
+          },
+          "draw": {
+            "prob": 25.6,
+            "fair_american": "+291"
+          },
+          "away": {
+            "prob": 15.7,
+            "fair_american": "+539"
+          }
+        },
+        "tie_no_bet": {
+          "home": {
+            "prob": 79.0,
+            "fair_american": "-375"
+          },
+          "away": {
+            "prob": 21.0,
+            "fair_american": "+375"
+          }
+        },
+        "totals": {
+          "over_1_5": {
+            "prob": 75.5,
+            "fair_american": "-308"
+          },
+          "under_1_5": {
+            "prob": 24.5,
+            "fair_american": "+308"
+          },
+          "over_2_5": {
+            "prob": 49.1,
+            "fair_american": "+104"
+          },
+          "under_2_5": {
+            "prob": 50.9,
+            "fair_american": "-104"
+          },
+          "over_3_5": {
+            "prob": 26.9,
+            "fair_american": "+272"
+          },
+          "under_3_5": {
+            "prob": 73.1,
+            "fair_american": "-272"
+          }
+        },
+        "spread": {
+          "home_minus_1_5": {
+            "prob": 34.6,
+            "fair_american": "+189"
+          },
+          "away_plus_1_5": {
+            "prob": 65.4,
+            "fair_american": "-189"
+          }
+        },
+        "player_props": [
+          {
+            "player_name": "Lionel Messi",
+            "team": "Inter Miami CF",
+            "anytime_goalscorer": {
+              "prob": 49.9,
+              "fair_american": "+100"
+            },
+            "anytime_assist": {
+              "prob": 53.4,
+              "fair_american": "-115"
+            },
+            "shots_over_25": {
+              "prob": 90.9,
+              "fair_american": "-1000"
+            }
+          },
+          {
+            "player_name": "Cucho Hernandez",
+            "team": "Columbus Crew",
+            "anytime_goalscorer": {
+              "prob": 28.5,
+              "fair_american": "+250"
+            },
+            "anytime_assist": {
+              "prob": 22.3,
+              "fair_american": "+349"
+            },
+            "shots_over_25": {
+              "prob": 44.6,
+              "fair_american": "+124"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "espn_401933718",
+      "league": "MLS",
+      "kickoff_iso": "2026-12-03T01:00Z",
+      "home_team": "Chicago Fire FC",
+      "away_team": "Charlotte FC",
+      "home_color": "#0891B2",
+      "away_color": "#1A85C8",
+      "home_emoji": "\u26bd",
+      "away_emoji": "\ud83d\udc51",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "STATUS_CANCELED",
+      "is_completed": false,
+      "model_markets": {
+        "home_xg": 2.23,
+        "away_xg": 0.43,
+        "moneyline": {
+          "home": {
+            "prob": 77.3,
+            "fair_american": "-341"
+          },
+          "draw": {
+            "prob": 17.7,
+            "fair_american": "+465"
+          },
+          "away": {
+            "prob": 5.0,
+            "fair_american": "+1913"
+          }
+        },
+        "tie_no_bet": {
+          "home": {
+            "prob": 94.0,
+            "fair_american": "-1556"
+          },
+          "away": {
+            "prob": 6.0,
+            "fair_american": "+1556"
+          }
+        },
+        "totals": {
+          "over_1_5": {
+            "prob": 74.6,
+            "fair_american": "-294"
+          },
+          "under_1_5": {
+            "prob": 25.4,
+            "fair_american": "+294"
+          },
+          "over_2_5": {
+            "prob": 48.3,
+            "fair_american": "+107"
+          },
+          "under_2_5": {
+            "prob": 51.7,
+            "fair_american": "-107"
+          },
+          "over_3_5": {
+            "prob": 25.8,
+            "fair_american": "+288"
+          },
+          "under_3_5": {
+            "prob": 74.2,
+            "fair_american": "-288"
+          }
+        },
+        "spread": {
+          "home_minus_1_5": {
+            "prob": 53.2,
+            "fair_american": "-114"
+          },
+          "away_plus_1_5": {
+            "prob": 46.8,
+            "fair_american": "+114"
+          }
+        },
+        "player_props": [
+          {
+            "player_name": "Key Attacker (Chi)",
+            "team": "Chicago Fire FC",
+            "anytime_goalscorer": {
+              "prob": 48.8,
+              "fair_american": "+105"
+            },
+            "anytime_assist": {
+              "prob": 36.0,
+              "fair_american": "+178"
+            },
+            "shots_over_25": {
+              "prob": 82.2,
+              "fair_american": "-461"
+            }
+          },
+          {
+            "player_name": "Key Attacker (Cha)",
+            "team": "Charlotte FC",
+            "anytime_goalscorer": {
+              "prob": 12.1,
+              "fair_american": "+726"
+            },
+            "anytime_assist": {
+              "prob": 8.2,
+              "fair_american": "+1114"
+            },
+            "shots_over_25": {
+              "prob": 5.6,
+              "fair_american": "+1672"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "espn_401933716",
+      "league": "MLS",
+      "kickoff_iso": "2026-12-03T01:00Z",
+      "home_team": "FC Dallas",
+      "away_team": "Portland Timbers",
+      "home_color": "#E31B23",
+      "away_color": "#004812",
+      "home_emoji": "\ud83e\udd20",
+      "away_emoji": "\ud83e\ude93",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "STATUS_SCHEDULED",
+      "is_completed": false,
+      "model_markets": {
+        "home_xg": 0.98,
+        "away_xg": 1.68,
+        "moneyline": {
+          "home": {
+            "prob": 20.6,
+            "fair_american": "+385"
+          },
+          "draw": {
+            "prob": 27.4,
+            "fair_american": "+265"
+          },
+          "away": {
+            "prob": 52.0,
+            "fair_american": "-108"
+          }
+        },
+        "tie_no_bet": {
+          "home": {
+            "prob": 28.4,
+            "fair_american": "+252"
+          },
+          "away": {
+            "prob": 71.6,
+            "fair_american": "-252"
+          }
+        },
+        "totals": {
+          "over_1_5": {
+            "prob": 75.7,
+            "fair_american": "-312"
+          },
+          "under_1_5": {
+            "prob": 24.3,
+            "fair_american": "+312"
+          },
+          "over_2_5": {
+            "prob": 49.2,
+            "fair_american": "+103"
+          },
+          "under_2_5": {
+            "prob": 50.8,
+            "fair_american": "-103"
+          },
+          "over_3_5": {
+            "prob": 27.1,
+            "fair_american": "+269"
+          },
+          "under_3_5": {
+            "prob": 72.9,
+            "fair_american": "-269"
+          }
+        },
+        "spread": {
+          "home_minus_1_5": {
+            "prob": 7.7,
+            "fair_american": "+1195"
+          },
+          "away_plus_1_5": {
+            "prob": 92.3,
+            "fair_american": "-1195"
+          }
+        },
+        "player_props": [
+          {
+            "player_name": "Key Attacker (FC )",
+            "team": "FC Dallas",
+            "anytime_goalscorer": {
+              "prob": 25.5,
+              "fair_american": "+293"
+            },
+            "anytime_assist": {
+              "prob": 17.8,
+              "fair_american": "+462"
+            },
+            "shots_over_25": {
+              "prob": 31.2,
+              "fair_american": "+220"
+            }
+          },
+          {
+            "player_name": "Key Attacker (Por)",
+            "team": "Portland Timbers",
+            "anytime_goalscorer": {
+              "prob": 39.6,
+              "fair_american": "+153"
+            },
+            "anytime_assist": {
+              "prob": 28.5,
+              "fair_american": "+250"
+            },
+            "shots_over_25": {
+              "prob": 65.2,
+              "fair_american": "-188"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "espn_401933736",
+      "league": "MLS",
+      "kickoff_iso": "2026-12-03T01:00Z",
+      "home_team": "Nashville SC",
+      "away_team": "FC Cincinnati",
+      "home_color": "#ECE81A",
+      "away_color": "#F05A22",
+      "home_emoji": "\ud83c\udfb8",
+      "away_emoji": "\ud83e\udd81",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "STATUS_CANCELED",
+      "is_completed": false,
+      "model_markets": {
+        "home_xg": 2.16,
+        "away_xg": 0.5,
+        "moneyline": {
+          "home": {
+            "prob": 74.4,
+            "fair_american": "-290"
+          },
+          "draw": {
+            "prob": 19.3,
+            "fair_american": "+419"
+          },
+          "away": {
+            "prob": 6.4,
+            "fair_american": "+1470"
+          }
+        },
+        "tie_no_bet": {
+          "home": {
+            "prob": 92.1,
+            "fair_american": "-1167"
+          },
+          "away": {
+            "prob": 7.9,
+            "fair_american": "+1167"
+          }
+        },
+        "totals": {
+          "over_1_5": {
+            "prob": 74.8,
+            "fair_american": "-297"
+          },
+          "under_1_5": {
+            "prob": 25.2,
+            "fair_american": "+297"
+          },
+          "over_2_5": {
+            "prob": 48.5,
+            "fair_american": "+106"
+          },
+          "under_2_5": {
+            "prob": 51.5,
+            "fair_american": "-106"
+          },
+          "over_3_5": {
+            "prob": 26.0,
+            "fair_american": "+285"
+          },
+          "under_3_5": {
+            "prob": 74.0,
+            "fair_american": "-285"
+          }
+        },
+        "spread": {
+          "home_minus_1_5": {
+            "prob": 49.9,
+            "fair_american": "+100"
+          },
+          "away_plus_1_5": {
+            "prob": 50.1,
+            "fair_american": "-100"
+          }
+        },
+        "player_props": [
+          {
+            "player_name": "Key Attacker (Nas)",
+            "team": "Nashville SC",
+            "anytime_goalscorer": {
+              "prob": 47.7,
+              "fair_american": "+110"
+            },
+            "anytime_assist": {
+              "prob": 35.1,
+              "fair_american": "+185"
+            },
+            "shots_over_25": {
+              "prob": 80.5,
+              "fair_american": "-413"
+            }
+          },
+          {
+            "player_name": "Key Attacker (FC )",
+            "team": "FC Cincinnati",
+            "anytime_goalscorer": {
+              "prob": 13.9,
+              "fair_american": "+618"
+            },
+            "anytime_assist": {
+              "prob": 9.5,
+              "fair_american": "+951"
+            },
+            "shots_over_25": {
+              "prob": 8.0,
+              "fair_american": "+1145"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "espn_401933735",
+      "league": "MLS",
+      "kickoff_iso": "2026-12-03T01:00Z",
+      "home_team": "St. Louis CITY SC",
+      "away_team": "LAFC",
+      "home_color": "#DD004A",
+      "away_color": "#C39E67",
+      "home_emoji": "\u26bd",
+      "away_emoji": "\ud83d\udda4",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "STATUS_SCHEDULED",
+      "is_completed": false,
+      "model_markets": {
+        "home_xg": 2.3,
+        "away_xg": 0.36,
+        "moneyline": {
+          "home": {
+            "prob": 80.2,
+            "fair_american": "-404"
+          },
+          "draw": {
+            "prob": 16.1,
+            "fair_american": "+522"
+          },
+          "away": {
+            "prob": 3.7,
+            "fair_american": "+2575"
+          }
+        },
+        "tie_no_bet": {
+          "home": {
+            "prob": 95.5,
+            "fair_american": "-2144"
+          },
+          "away": {
+            "prob": 4.5,
+            "fair_american": "+2144"
+          }
+        },
+        "totals": {
+          "over_1_5": {
+            "prob": 74.4,
+            "fair_american": "-290"
+          },
+          "under_1_5": {
+            "prob": 25.6,
+            "fair_american": "+290"
+          },
+          "over_2_5": {
+            "prob": 48.1,
+            "fair_american": "+108"
+          },
+          "under_2_5": {
+            "prob": 51.9,
+            "fair_american": "-108"
+          },
+          "over_3_5": {
+            "prob": 25.5,
+            "fair_american": "+293"
+          },
+          "under_3_5": {
+            "prob": 74.5,
+            "fair_american": "-293"
+          }
+        },
+        "spread": {
+          "home_minus_1_5": {
+            "prob": 56.5,
+            "fair_american": "-130"
+          },
+          "away_plus_1_5": {
+            "prob": 43.5,
+            "fair_american": "+130"
+          }
+        },
+        "player_props": [
+          {
+            "player_name": "Key Attacker (St.)",
+            "team": "St. Louis CITY SC",
+            "anytime_goalscorer": {
+              "prob": 49.8,
+              "fair_american": "+101"
+            },
+            "anytime_assist": {
+              "prob": 36.9,
+              "fair_american": "+171"
+            },
+            "shots_over_25": {
+              "prob": 83.7,
+              "fair_american": "-515"
+            }
+          },
+          {
+            "player_name": "Key Attacker (LAF)",
+            "team": "LAFC",
+            "anytime_goalscorer": {
+              "prob": 10.2,
+              "fair_american": "+877"
+            },
+            "anytime_assist": {
+              "prob": 6.9,
+              "fair_american": "+1339"
+            },
+            "shots_over_25": {
+              "prob": 3.7,
+              "fair_american": "+2631"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "espn_401933717",
+      "league": "MLS",
+      "kickoff_iso": "2026-12-03T02:00Z",
+      "home_team": "Vancouver Whitecaps",
+      "away_team": "Real Salt Lake",
+      "home_color": "#00205B",
+      "away_color": "#B30838",
+      "home_emoji": "\ud83c\udfd4\ufe0f",
+      "away_emoji": "\ud83d\udc51",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "STATUS_CANCELED",
+      "is_completed": false,
+      "model_markets": {
+        "home_xg": 1.05,
+        "away_xg": 1.61,
+        "moneyline": {
+          "home": {
+            "prob": 23.3,
+            "fair_american": "+329"
+          },
+          "draw": {
+            "prob": 28.1,
+            "fair_american": "+255"
+          },
+          "away": {
+            "prob": 48.6,
+            "fair_american": "+106"
+          }
+        },
+        "tie_no_bet": {
+          "home": {
+            "prob": 32.4,
+            "fair_american": "+208"
+          },
+          "away": {
+            "prob": 67.6,
+            "fair_american": "-208"
+          }
+        },
+        "totals": {
+          "over_1_5": {
+            "prob": 75.8,
+            "fair_american": "-313"
+          },
+          "under_1_5": {
+            "prob": 24.2,
+            "fair_american": "+313"
+          },
+          "over_2_5": {
+            "prob": 49.3,
+            "fair_american": "+103"
+          },
+          "under_2_5": {
+            "prob": 50.7,
+            "fair_american": "-103"
+          },
+          "over_3_5": {
+            "prob": 27.2,
+            "fair_american": "+268"
+          },
+          "under_3_5": {
+            "prob": 72.8,
+            "fair_american": "-268"
+          }
+        },
+        "spread": {
+          "home_minus_1_5": {
+            "prob": 9.2,
+            "fair_american": "+991"
+          },
+          "away_plus_1_5": {
+            "prob": 90.8,
+            "fair_american": "-991"
+          }
+        },
+        "player_props": [
+          {
+            "player_name": "Key Attacker (Van)",
+            "team": "Vancouver Whitecaps",
+            "anytime_goalscorer": {
+              "prob": 27.0,
+              "fair_american": "+270"
+            },
+            "anytime_assist": {
+              "prob": 18.9,
+              "fair_american": "+428"
+            },
+            "shots_over_25": {
+              "prob": 35.0,
+              "fair_american": "+185"
+            }
+          },
+          {
+            "player_name": "Key Attacker (Rea)",
+            "team": "Real Salt Lake",
+            "anytime_goalscorer": {
+              "prob": 38.3,
+              "fair_american": "+161"
+            },
+            "anytime_assist": {
+              "prob": 27.5,
+              "fair_american": "+263"
+            },
+            "shots_over_25": {
+              "prob": 62.4,
+              "fair_american": "-166"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "espn_401933715",
+      "league": "MLS",
+      "kickoff_iso": "2026-12-03T03:00Z",
+      "home_team": "San Jose Earthquakes",
+      "away_team": "Houston Dynamo FC",
+      "home_color": "#0051BA",
+      "away_color": "#FF6B00",
+      "home_emoji": "\u26a1",
+      "away_emoji": "\u26a1",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "STATUS_SCHEDULED",
+      "is_completed": false,
+      "model_markets": {
+        "home_xg": 1.51,
+        "away_xg": 1.15,
+        "moneyline": {
+          "home": {
+            "prob": 43.7,
+            "fair_american": "+129"
           },
           "draw": {
             "prob": 28.9,
             "fair_american": "+246"
           },
           "away": {
-            "prob": 43.3,
-            "fair_american": "+131"
+            "prob": 27.4,
+            "fair_american": "+265"
           }
         },
         "tie_no_bet": {
           "home": {
-            "prob": 39.1,
-            "fair_american": "+156"
+            "prob": 61.5,
+            "fair_american": "-160"
           },
           "away": {
-            "prob": 60.9,
-            "fair_american": "-156"
+            "prob": 38.5,
+            "fair_american": "+160"
           }
         },
         "totals": {
@@ -1317,271 +1769,45 @@
         },
         "spread": {
           "home_minus_1_5": {
-            "prob": 11.7,
-            "fair_american": "+751"
+            "prob": 22.4,
+            "fair_american": "+347"
           },
           "away_plus_1_5": {
-            "prob": 88.3,
-            "fair_american": "-751"
+            "prob": 77.6,
+            "fair_american": "-347"
           }
         },
         "player_props": [
           {
-            "player_name": "Key Attacker (FC )",
-            "team": "FC Cincinnati",
+            "player_name": "Key Attacker (San)",
+            "team": "San Jose Earthquakes",
             "anytime_goalscorer": {
-              "prob": 29.4,
-              "fair_american": "+240"
+              "prob": 36.4,
+              "fair_american": "+175"
             },
             "anytime_assist": {
-              "prob": 20.7,
-              "fair_american": "+383"
+              "prob": 26.1,
+              "fair_american": "+284"
             },
             "shots_over_25": {
-              "prob": 40.9,
-              "fair_american": "+144"
+              "prob": 58.1,
+              "fair_american": "-139"
             }
           },
           {
-            "player_name": "Key Attacker (Nas)",
-            "team": "Nashville SC",
+            "player_name": "Key Attacker (Hou)",
+            "team": "Houston Dynamo FC",
             "anytime_goalscorer": {
-              "prob": 36.2,
-              "fair_american": "+176"
+              "prob": 29.2,
+              "fair_american": "+243"
             },
             "anytime_assist": {
-              "prob": 25.9,
-              "fair_american": "+286"
+              "prob": 20.5,
+              "fair_american": "+387"
             },
             "shots_over_25": {
-              "prob": 57.7,
-              "fair_american": "-136"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "fixture_id": "espn_401933726",
-      "league": "MLS",
-      "kickoff_iso": "2026-11-29T01:30Z",
-      "home_team": "LAFC",
-      "away_team": "St. Louis CITY SC",
-      "home_color": "#C39E67",
-      "away_color": "#DD004A",
-      "home_emoji": "\ud83d\udda4",
-      "away_emoji": "\u26bd",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
-      "model_markets": {
-        "home_xg": 1.03,
-        "away_xg": 1.63,
-        "moneyline": {
-          "home": {
-            "prob": 22.5,
-            "fair_american": "+344"
-          },
-          "draw": {
-            "prob": 27.9,
-            "fair_american": "+258"
-          },
-          "away": {
-            "prob": 49.5,
-            "fair_american": "+102"
-          }
-        },
-        "tie_no_bet": {
-          "home": {
-            "prob": 31.2,
-            "fair_american": "+220"
-          },
-          "away": {
-            "prob": 68.8,
-            "fair_american": "-220"
-          }
-        },
-        "totals": {
-          "over_1_5": {
-            "prob": 75.7,
-            "fair_american": "-312"
-          },
-          "under_1_5": {
-            "prob": 24.3,
-            "fair_american": "+312"
-          },
-          "over_2_5": {
-            "prob": 49.3,
-            "fair_american": "+103"
-          },
-          "under_2_5": {
-            "prob": 50.7,
-            "fair_american": "-103"
-          },
-          "over_3_5": {
-            "prob": 27.2,
-            "fair_american": "+268"
-          },
-          "under_3_5": {
-            "prob": 72.8,
-            "fair_american": "-268"
-          }
-        },
-        "spread": {
-          "home_minus_1_5": {
-            "prob": 8.7,
-            "fair_american": "+1044"
-          },
-          "away_plus_1_5": {
-            "prob": 91.3,
-            "fair_american": "-1044"
-          }
-        },
-        "player_props": [
-          {
-            "player_name": "Key Attacker (LAF)",
-            "team": "LAFC",
-            "anytime_goalscorer": {
-              "prob": 26.6,
-              "fair_american": "+276"
-            },
-            "anytime_assist": {
-              "prob": 18.6,
-              "fair_american": "+437"
-            },
-            "shots_over_25": {
-              "prob": 34.0,
-              "fair_american": "+194"
-            }
-          },
-          {
-            "player_name": "Key Attacker (St.)",
-            "team": "St. Louis CITY SC",
-            "anytime_goalscorer": {
-              "prob": 38.7,
-              "fair_american": "+159"
-            },
-            "anytime_assist": {
-              "prob": 27.8,
-              "fair_american": "+259"
-            },
-            "shots_over_25": {
-              "prob": 63.2,
-              "fair_american": "-172"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "fixture_id": "espn_401933721",
-      "league": "MLS",
-      "kickoff_iso": "2026-11-29T03:30Z",
-      "home_team": "Portland Timbers",
-      "away_team": "FC Dallas",
-      "home_color": "#004812",
-      "away_color": "#E31B23",
-      "home_emoji": "\ud83e\ude93",
-      "away_emoji": "\ud83e\udd20",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
-      "model_markets": {
-        "home_xg": 2.35,
-        "away_xg": 0.31,
-        "moneyline": {
-          "home": {
-            "prob": 82.1,
-            "fair_american": "-459"
-          },
-          "draw": {
-            "prob": 14.9,
-            "fair_american": "+571"
-          },
-          "away": {
-            "prob": 3.0,
-            "fair_american": "+3273"
-          }
-        },
-        "tie_no_bet": {
-          "home": {
-            "prob": 96.5,
-            "fair_american": "-2770"
-          },
-          "away": {
-            "prob": 3.5,
-            "fair_american": "+2770"
-          }
-        },
-        "totals": {
-          "over_1_5": {
-            "prob": 74.2,
-            "fair_american": "-288"
-          },
-          "under_1_5": {
-            "prob": 25.8,
-            "fair_american": "+288"
-          },
-          "over_2_5": {
-            "prob": 47.9,
-            "fair_american": "+109"
-          },
-          "under_2_5": {
-            "prob": 52.1,
-            "fair_american": "-109"
-          },
-          "over_3_5": {
-            "prob": 25.3,
-            "fair_american": "+296"
-          },
-          "under_3_5": {
-            "prob": 74.7,
-            "fair_american": "-296"
-          }
-        },
-        "spread": {
-          "home_minus_1_5": {
-            "prob": 58.8,
-            "fair_american": "-143"
-          },
-          "away_plus_1_5": {
-            "prob": 41.2,
-            "fair_american": "+143"
-          }
-        },
-        "player_props": [
-          {
-            "player_name": "Key Attacker (Por)",
-            "team": "Portland Timbers",
-            "anytime_goalscorer": {
-              "prob": 50.6,
-              "fair_american": "-102"
-            },
-            "anytime_assist": {
-              "prob": 37.5,
-              "fair_american": "+167"
-            },
-            "shots_over_25": {
-              "prob": 84.8,
-              "fair_american": "-557"
-            }
-          },
-          {
-            "player_name": "Key Attacker (FC )",
-            "team": "FC Dallas",
-            "anytime_goalscorer": {
-              "prob": 8.9,
-              "fair_american": "+1026"
-            },
-            "anytime_assist": {
-              "prob": 6.0,
-              "fair_american": "+1563"
-            },
-            "shots_over_25": {
-              "prob": 2.5,
-              "fair_american": "+3878"
+              "prob": 40.4,
+              "fair_american": "+148"
             }
           }
         ]
