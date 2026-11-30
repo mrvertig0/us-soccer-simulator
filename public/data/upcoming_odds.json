@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-29T19:01:40.970807+00:00",
+    "generated_at": "2026-11-30T23:56:21.048510+00:00",
     "engine_status": "multisource_active",
     "fixture_count": 16
   },
@@ -1260,7 +1260,7 @@
       "away_emoji": "\ud83e\ude93",
       "home_score": 0,
       "away_score": 0,
-      "status": "STATUS_SCHEDULED",
+      "status": "STATUS_CANCELED",
       "is_completed": false,
       "model_markets": {
         "home_xg": 0.98,
@@ -1477,7 +1477,7 @@
     {
       "fixture_id": "espn_401933735",
       "league": "MLS",
-      "kickoff_iso": "2026-12-03T01:00Z",
+      "kickoff_iso": "2026-12-03T01:30Z",
       "home_team": "St. Louis CITY SC",
       "away_team": "LAFC",
       "home_color": "#DD004A",
