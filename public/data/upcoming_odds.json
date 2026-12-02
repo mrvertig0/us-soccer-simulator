@@ -1,8 +1,8 @@
 {
   "metadata": {
-    "generated_at": "2026-11-30T23:56:21.048510+00:00",
+    "generated_at": "2026-12-02T08:32:04.309344+00:00",
     "engine_status": "multisource_active",
-    "fixture_count": 16
+    "fixture_count": 13
   },
   "fixtures": [
     {
@@ -452,458 +452,6 @@
             "shots_over_25": {
               "prob": 18.1,
               "fair_american": "+452"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "fixture_id": "espn_401878603",
-      "league": "USL Super League",
-      "kickoff_iso": "2026-11-28T23:00Z",
-      "home_team": "Brooklyn FC",
-      "away_team": "Lexington SC",
-      "home_color": "#111827",
-      "away_color": "#00529B",
-      "home_emoji": "\ud83c\udf09",
-      "away_emoji": "\ud83d\udc0e",
-      "home_score": 0,
-      "away_score": 2,
-      "status": "STATUS_FULL_TIME",
-      "is_completed": true,
-      "model_markets": {
-        "home_xg": 0.7,
-        "away_xg": 1.96,
-        "moneyline": {
-          "home": {
-            "prob": 11.3,
-            "fair_american": "+782"
-          },
-          "draw": {
-            "prob": 23.3,
-            "fair_american": "+330"
-          },
-          "away": {
-            "prob": 65.4,
-            "fair_american": "-189"
-          }
-        },
-        "tie_no_bet": {
-          "home": {
-            "prob": 14.8,
-            "fair_american": "+576"
-          },
-          "away": {
-            "prob": 85.2,
-            "fair_american": "-576"
-          }
-        },
-        "totals": {
-          "over_1_5": {
-            "prob": 75.3,
-            "fair_american": "-304"
-          },
-          "under_1_5": {
-            "prob": 24.7,
-            "fair_american": "+304"
-          },
-          "over_2_5": {
-            "prob": 48.9,
-            "fair_american": "+105"
-          },
-          "under_2_5": {
-            "prob": 51.1,
-            "fair_american": "-105"
-          },
-          "over_3_5": {
-            "prob": 26.6,
-            "fair_american": "+276"
-          },
-          "under_3_5": {
-            "prob": 73.4,
-            "fair_american": "-276"
-          }
-        },
-        "spread": {
-          "home_minus_1_5": {
-            "prob": 3.4,
-            "fair_american": "+2885"
-          },
-          "away_plus_1_5": {
-            "prob": 96.6,
-            "fair_american": "-2885"
-          }
-        },
-        "player_props": [
-          {
-            "player_name": "Key Attacker (Bro)",
-            "team": "Brooklyn FC",
-            "anytime_goalscorer": {
-              "prob": 18.9,
-              "fair_american": "+428"
-            },
-            "anytime_assist": {
-              "prob": 13.1,
-              "fair_american": "+665"
-            },
-            "shots_over_25": {
-              "prob": 16.7,
-              "fair_american": "+501"
-            }
-          },
-          {
-            "player_name": "Key Attacker (Lex)",
-            "team": "Lexington SC",
-            "anytime_goalscorer": {
-              "prob": 44.5,
-              "fair_american": "+125"
-            },
-            "anytime_assist": {
-              "prob": 32.4,
-              "fair_american": "+208"
-            },
-            "shots_over_25": {
-              "prob": 75.0,
-              "fair_american": "-300"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "fixture_id": "espn_401878602",
-      "league": "USL Super League",
-      "kickoff_iso": "2026-11-28T23:00Z",
-      "home_team": "Carolina Ascent FC",
-      "away_team": "Dallas Trinity FC",
-      "home_color": "#0047AB",
-      "away_color": "#002D62",
-      "home_emoji": "\u26bd",
-      "away_emoji": "\ud83e\udd20",
-      "home_score": 3,
-      "away_score": 0,
-      "status": "STATUS_FULL_TIME",
-      "is_completed": true,
-      "model_markets": {
-        "home_xg": 2.02,
-        "away_xg": 0.64,
-        "moneyline": {
-          "home": {
-            "prob": 68.1,
-            "fair_american": "-214"
-          },
-          "draw": {
-            "prob": 22.2,
-            "fair_american": "+351"
-          },
-          "away": {
-            "prob": 9.7,
-            "fair_american": "+931"
-          }
-        },
-        "tie_no_bet": {
-          "home": {
-            "prob": 87.5,
-            "fair_american": "-702"
-          },
-          "away": {
-            "prob": 12.5,
-            "fair_american": "+702"
-          }
-        },
-        "totals": {
-          "over_1_5": {
-            "prob": 75.1,
-            "fair_american": "-302"
-          },
-          "under_1_5": {
-            "prob": 24.9,
-            "fair_american": "+302"
-          },
-          "over_2_5": {
-            "prob": 48.8,
-            "fair_american": "+105"
-          },
-          "under_2_5": {
-            "prob": 51.2,
-            "fair_american": "-105"
-          },
-          "over_3_5": {
-            "prob": 26.4,
-            "fair_american": "+278"
-          },
-          "under_3_5": {
-            "prob": 73.6,
-            "fair_american": "-278"
-          }
-        },
-        "spread": {
-          "home_minus_1_5": {
-            "prob": 43.4,
-            "fair_american": "+130"
-          },
-          "away_plus_1_5": {
-            "prob": 56.6,
-            "fair_american": "-130"
-          }
-        },
-        "player_props": [
-          {
-            "player_name": "Key Attacker (Car)",
-            "team": "Carolina Ascent FC",
-            "anytime_goalscorer": {
-              "prob": 45.4,
-              "fair_american": "+120"
-            },
-            "anytime_assist": {
-              "prob": 33.2,
-              "fair_american": "+201"
-            },
-            "shots_over_25": {
-              "prob": 76.8,
-              "fair_american": "-330"
-            }
-          },
-          {
-            "player_name": "Key Attacker (Dal)",
-            "team": "Dallas Trinity FC",
-            "anytime_goalscorer": {
-              "prob": 17.5,
-              "fair_american": "+472"
-            },
-            "anytime_assist": {
-              "prob": 12.0,
-              "fair_american": "+732"
-            },
-            "shots_over_25": {
-              "prob": 13.8,
-              "fair_american": "+623"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "fixture_id": "espn_401878601",
-      "league": "USL Super League",
-      "kickoff_iso": "2026-11-28T23:00Z",
-      "home_team": "Fort Lauderdale United FC",
-      "away_team": "DC Power FC",
-      "home_color": "#059669",
-      "away_color": "#2563EB",
-      "home_emoji": "\u26bd",
-      "away_emoji": "\u26bd",
-      "home_score": 0,
-      "away_score": 2,
-      "status": "STATUS_FULL_TIME",
-      "is_completed": true,
-      "model_markets": {
-        "home_xg": 1.75,
-        "away_xg": 0.91,
-        "moneyline": {
-          "home": {
-            "prob": 55.4,
-            "fair_american": "-124"
-          },
-          "draw": {
-            "prob": 26.6,
-            "fair_american": "+276"
-          },
-          "away": {
-            "prob": 18.1,
-            "fair_american": "+454"
-          }
-        },
-        "tie_no_bet": {
-          "home": {
-            "prob": 75.4,
-            "fair_american": "-307"
-          },
-          "away": {
-            "prob": 24.6,
-            "fair_american": "+307"
-          }
-        },
-        "totals": {
-          "over_1_5": {
-            "prob": 75.6,
-            "fair_american": "-310"
-          },
-          "under_1_5": {
-            "prob": 24.4,
-            "fair_american": "+310"
-          },
-          "over_2_5": {
-            "prob": 49.2,
-            "fair_american": "+103"
-          },
-          "under_2_5": {
-            "prob": 50.8,
-            "fair_american": "-103"
-          },
-          "over_3_5": {
-            "prob": 27.0,
-            "fair_american": "+270"
-          },
-          "under_3_5": {
-            "prob": 73.0,
-            "fair_american": "-270"
-          }
-        },
-        "spread": {
-          "home_minus_1_5": {
-            "prob": 31.6,
-            "fair_american": "+216"
-          },
-          "away_plus_1_5": {
-            "prob": 68.4,
-            "fair_american": "-216"
-          }
-        },
-        "player_props": [
-          {
-            "player_name": "Key Attacker (For)",
-            "team": "Fort Lauderdale United FC",
-            "anytime_goalscorer": {
-              "prob": 40.8,
-              "fair_american": "+145"
-            },
-            "anytime_assist": {
-              "prob": 29.5,
-              "fair_american": "+239"
-            },
-            "shots_over_25": {
-              "prob": 67.9,
-              "fair_american": "-212"
-            }
-          },
-          {
-            "player_name": "Key Attacker (DC )",
-            "team": "DC Power FC",
-            "anytime_goalscorer": {
-              "prob": 23.9,
-              "fair_american": "+319"
-            },
-            "anytime_assist": {
-              "prob": 16.6,
-              "fair_american": "+501"
-            },
-            "shots_over_25": {
-              "prob": 27.5,
-              "fair_american": "+264"
-            }
-          }
-        ]
-      }
-    },
-    {
-      "fixture_id": "espn_401878600",
-      "league": "USL Super League",
-      "kickoff_iso": "2026-11-28T23:00Z",
-      "home_team": "Tampa Bay Sun FC",
-      "away_team": "Sporting Jax",
-      "home_color": "#005A36",
-      "away_color": "#2563EB",
-      "home_emoji": "\ud83c\udf34",
-      "away_emoji": "\u26bd",
-      "home_score": 0,
-      "away_score": 2,
-      "status": "STATUS_FULL_TIME",
-      "is_completed": true,
-      "model_markets": {
-        "home_xg": 1.79,
-        "away_xg": 0.87,
-        "moneyline": {
-          "home": {
-            "prob": 57.3,
-            "fair_american": "-134"
-          },
-          "draw": {
-            "prob": 26.0,
-            "fair_american": "+284"
-          },
-          "away": {
-            "prob": 16.7,
-            "fair_american": "+500"
-          }
-        },
-        "tie_no_bet": {
-          "home": {
-            "prob": 77.5,
-            "fair_american": "-344"
-          },
-          "away": {
-            "prob": 22.5,
-            "fair_american": "+344"
-          }
-        },
-        "totals": {
-          "over_1_5": {
-            "prob": 75.6,
-            "fair_american": "-309"
-          },
-          "under_1_5": {
-            "prob": 24.4,
-            "fair_american": "+309"
-          },
-          "over_2_5": {
-            "prob": 49.1,
-            "fair_american": "+104"
-          },
-          "under_2_5": {
-            "prob": 50.9,
-            "fair_american": "-104"
-          },
-          "over_3_5": {
-            "prob": 27.0,
-            "fair_american": "+271"
-          },
-          "under_3_5": {
-            "prob": 73.0,
-            "fair_american": "-271"
-          }
-        },
-        "spread": {
-          "home_minus_1_5": {
-            "prob": 33.3,
-            "fair_american": "+200"
-          },
-          "away_plus_1_5": {
-            "prob": 66.7,
-            "fair_american": "-200"
-          }
-        },
-        "player_props": [
-          {
-            "player_name": "Key Attacker (Tam)",
-            "team": "Tampa Bay Sun FC",
-            "anytime_goalscorer": {
-              "prob": 41.6,
-              "fair_american": "+141"
-            },
-            "anytime_assist": {
-              "prob": 30.1,
-              "fair_american": "+232"
-            },
-            "shots_over_25": {
-              "prob": 69.4,
-              "fair_american": "-226"
-            }
-          },
-          {
-            "player_name": "Key Attacker (Spo)",
-            "team": "Sporting Jax",
-            "anytime_goalscorer": {
-              "prob": 23.0,
-              "fair_american": "+335"
-            },
-            "anytime_assist": {
-              "prob": 16.0,
-              "fair_american": "+526"
-            },
-            "shots_over_25": {
-              "prob": 25.3,
-              "fair_american": "+295"
             }
           }
         ]
@@ -1808,6 +1356,119 @@
             "shots_over_25": {
               "prob": 40.4,
               "fair_american": "+148"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "espn_401937457",
+      "league": "USL Super League",
+      "kickoff_iso": "2026-12-05T00:00Z",
+      "home_team": "Carolina Ascent FC",
+      "away_team": "Lexington SC",
+      "home_color": "#0047AB",
+      "away_color": "#00529B",
+      "home_emoji": "\u26bd",
+      "away_emoji": "\ud83d\udc0e",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "STATUS_SCHEDULED",
+      "is_completed": false,
+      "model_markets": {
+        "home_xg": 1.44,
+        "away_xg": 1.22,
+        "moneyline": {
+          "home": {
+            "prob": 40.4,
+            "fair_american": "+147"
+          },
+          "draw": {
+            "prob": 29.2,
+            "fair_american": "+242"
+          },
+          "away": {
+            "prob": 30.4,
+            "fair_american": "+229"
+          }
+        },
+        "tie_no_bet": {
+          "home": {
+            "prob": 57.1,
+            "fair_american": "-133"
+          },
+          "away": {
+            "prob": 42.9,
+            "fair_american": "+133"
+          }
+        },
+        "totals": {
+          "over_1_5": {
+            "prob": 75.9,
+            "fair_american": "-314"
+          },
+          "under_1_5": {
+            "prob": 24.1,
+            "fair_american": "+314"
+          },
+          "over_2_5": {
+            "prob": 49.4,
+            "fair_american": "+102"
+          },
+          "under_2_5": {
+            "prob": 50.6,
+            "fair_american": "-102"
+          },
+          "over_3_5": {
+            "prob": 27.3,
+            "fair_american": "+266"
+          },
+          "under_3_5": {
+            "prob": 72.7,
+            "fair_american": "-266"
+          }
+        },
+        "spread": {
+          "home_minus_1_5": {
+            "prob": 20.0,
+            "fair_american": "+401"
+          },
+          "away_plus_1_5": {
+            "prob": 80.0,
+            "fair_american": "-401"
+          }
+        },
+        "player_props": [
+          {
+            "player_name": "Key Attacker (Car)",
+            "team": "Carolina Ascent FC",
+            "anytime_goalscorer": {
+              "prob": 35.1,
+              "fair_american": "+185"
+            },
+            "anytime_assist": {
+              "prob": 25.0,
+              "fair_american": "+300"
+            },
+            "shots_over_25": {
+              "prob": 54.9,
+              "fair_american": "-122"
+            }
+          },
+          {
+            "player_name": "Key Attacker (Lex)",
+            "team": "Lexington SC",
+            "anytime_goalscorer": {
+              "prob": 30.6,
+              "fair_american": "+226"
+            },
+            "anytime_assist": {
+              "prob": 21.7,
+              "fair_american": "+362"
+            },
+            "shots_over_25": {
+              "prob": 44.1,
+              "fair_american": "+127"
             }
           }
         ]
