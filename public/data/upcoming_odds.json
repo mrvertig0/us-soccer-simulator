@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-03T05:58:30.777054+00:00",
+    "generated_at": "2026-12-03T13:08:26.813442+00:00",
     "engine_status": "multisource_active",
     "fixture_count": 6
   },
@@ -574,59 +574,59 @@
       "fixture_id": "espn_401937601",
       "league": "MLS",
       "kickoff_iso": "2026-12-06T00:30Z",
-      "home_team": "TBD Home",
+      "home_team": "New England Revolution",
       "away_team": "Columbus Crew",
-      "home_color": "#2563EB",
+      "home_color": "#0A2240",
       "away_color": "#FED100",
-      "home_emoji": "\u26bd",
+      "home_emoji": "\ud83c\udfa9",
       "away_emoji": "\ud83d\udc77",
       "home_score": 0,
       "away_score": 0,
       "status": "STATUS_SCHEDULED",
       "is_completed": false,
       "model_markets": {
-        "home_xg": 1.41,
-        "away_xg": 1.25,
+        "home_xg": 1.15,
+        "away_xg": 1.51,
         "moneyline": {
           "home": {
-            "prob": 39.0,
-            "fair_american": "+156"
+            "prob": 27.4,
+            "fair_american": "+265"
           },
           "draw": {
-            "prob": 29.3,
-            "fair_american": "+241"
+            "prob": 28.9,
+            "fair_american": "+246"
           },
           "away": {
-            "prob": 31.7,
-            "fair_american": "+215"
+            "prob": 43.7,
+            "fair_american": "+129"
           }
         },
         "tie_no_bet": {
           "home": {
-            "prob": 55.2,
-            "fair_american": "-123"
+            "prob": 38.5,
+            "fair_american": "+160"
           },
           "away": {
-            "prob": 44.8,
-            "fair_american": "+123"
+            "prob": 61.5,
+            "fair_american": "-160"
           }
         },
         "totals": {
           "over_1_5": {
-            "prob": 75.9,
-            "fair_american": "-315"
+            "prob": 75.8,
+            "fair_american": "-314"
           },
           "under_1_5": {
-            "prob": 24.1,
-            "fair_american": "+315"
+            "prob": 24.2,
+            "fair_american": "+314"
           },
           "over_2_5": {
             "prob": 49.4,
-            "fair_american": "+102"
+            "fair_american": "+103"
           },
           "under_2_5": {
             "prob": 50.6,
-            "fair_american": "-102"
+            "fair_american": "-103"
           },
           "over_3_5": {
             "prob": 27.3,
@@ -639,45 +639,45 @@
         },
         "spread": {
           "home_minus_1_5": {
-            "prob": 19.0,
-            "fair_american": "+427"
+            "prob": 11.5,
+            "fair_american": "+770"
           },
           "away_plus_1_5": {
-            "prob": 81.0,
-            "fair_american": "-427"
+            "prob": 88.5,
+            "fair_american": "-770"
           }
         },
         "player_props": [
           {
-            "player_name": "Key Attacker (TBD)",
-            "team": "TBD Home",
+            "player_name": "Key Attacker (New)",
+            "team": "New England Revolution",
             "anytime_goalscorer": {
-              "prob": 34.5,
-              "fair_american": "+190"
+              "prob": 29.2,
+              "fair_american": "+243"
             },
             "anytime_assist": {
-              "prob": 24.6,
-              "fair_american": "+307"
+              "prob": 20.5,
+              "fair_american": "+387"
             },
             "shots_over_25": {
-              "prob": 53.5,
-              "fair_american": "-115"
+              "prob": 40.4,
+              "fair_american": "+148"
             }
           },
           {
             "player_name": "Cucho Hernandez",
             "team": "Columbus Crew",
             "anytime_goalscorer": {
-              "prob": 39.3,
-              "fair_american": "+154"
+              "prob": 45.3,
+              "fair_american": "+121"
             },
             "anytime_assist": {
-              "prob": 31.3,
-              "fair_american": "+220"
+              "prob": 36.4,
+              "fair_american": "+175"
             },
             "shots_over_25": {
-              "prob": 70.8,
-              "fair_american": "-242"
+              "prob": 81.7,
+              "fair_american": "-448"
             }
           }
         ]
