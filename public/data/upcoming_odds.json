@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-04T19:37:33.302707+00:00",
+    "generated_at": "2026-12-05T19:07:27.382049+00:00",
     "engine_status": "multisource_active",
     "fixture_count": 6
   },
@@ -458,113 +458,113 @@
       }
     },
     {
-      "fixture_id": "espn_401937457",
+      "fixture_id": "espn_401937456",
       "league": "USL Super League",
-      "kickoff_iso": "2026-12-05T00:00Z",
-      "home_team": "Carolina Ascent FC",
-      "away_team": "Lexington SC",
-      "home_color": "#0047AB",
-      "away_color": "#00529B",
+      "kickoff_iso": "2026-12-05T18:00Z",
+      "home_team": "DC Power FC",
+      "away_team": "Sporting Jax",
+      "home_color": "#2563EB",
+      "away_color": "#2563EB",
       "home_emoji": "\u26bd",
-      "away_emoji": "\ud83d\udc0e",
+      "away_emoji": "\u26bd",
       "home_score": 0,
-      "away_score": 0,
-      "status": "STATUS_SCHEDULED",
+      "away_score": 2,
+      "status": "STATUS_HALFTIME",
       "is_completed": false,
       "model_markets": {
-        "home_xg": 1.44,
-        "away_xg": 1.22,
+        "home_xg": 2.17,
+        "away_xg": 0.49,
         "moneyline": {
           "home": {
-            "prob": 40.4,
-            "fair_american": "+147"
+            "prob": 74.8,
+            "fair_american": "-297"
           },
           "draw": {
-            "prob": 29.2,
-            "fair_american": "+242"
+            "prob": 19.0,
+            "fair_american": "+425"
           },
           "away": {
-            "prob": 30.4,
-            "fair_american": "+229"
+            "prob": 6.2,
+            "fair_american": "+1523"
           }
         },
         "tie_no_bet": {
           "home": {
-            "prob": 57.1,
-            "fair_american": "-133"
+            "prob": 92.4,
+            "fair_american": "-1214"
           },
           "away": {
-            "prob": 42.9,
-            "fair_american": "+133"
+            "prob": 7.6,
+            "fair_american": "+1214"
           }
         },
         "totals": {
           "over_1_5": {
-            "prob": 75.9,
-            "fair_american": "-314"
+            "prob": 74.8,
+            "fair_american": "-296"
           },
           "under_1_5": {
-            "prob": 24.1,
-            "fair_american": "+314"
+            "prob": 25.2,
+            "fair_american": "+296"
           },
           "over_2_5": {
-            "prob": 49.4,
-            "fair_american": "+102"
+            "prob": 48.4,
+            "fair_american": "+106"
           },
           "under_2_5": {
-            "prob": 50.6,
-            "fair_american": "-102"
+            "prob": 51.6,
+            "fair_american": "-106"
           },
           "over_3_5": {
-            "prob": 27.3,
-            "fair_american": "+266"
+            "prob": 26.0,
+            "fair_american": "+285"
           },
           "under_3_5": {
-            "prob": 72.7,
-            "fair_american": "-266"
+            "prob": 74.0,
+            "fair_american": "-285"
           }
         },
         "spread": {
           "home_minus_1_5": {
-            "prob": 20.0,
-            "fair_american": "+401"
+            "prob": 50.4,
+            "fair_american": "-102"
           },
           "away_plus_1_5": {
-            "prob": 80.0,
-            "fair_american": "-401"
+            "prob": 49.6,
+            "fair_american": "+102"
           }
         },
         "player_props": [
           {
-            "player_name": "Key Attacker (Car)",
-            "team": "Carolina Ascent FC",
+            "player_name": "Key Attacker (DC )",
+            "team": "DC Power FC",
             "anytime_goalscorer": {
-              "prob": 35.1,
-              "fair_american": "+185"
+              "prob": 47.8,
+              "fair_american": "+109"
             },
             "anytime_assist": {
-              "prob": 25.0,
-              "fair_american": "+300"
+              "prob": 35.2,
+              "fair_american": "+184"
             },
             "shots_over_25": {
-              "prob": 54.9,
-              "fair_american": "-122"
+              "prob": 80.8,
+              "fair_american": "-420"
             }
           },
           {
-            "player_name": "Key Attacker (Lex)",
-            "team": "Lexington SC",
+            "player_name": "Key Attacker (Spo)",
+            "team": "Sporting Jax",
             "anytime_goalscorer": {
-              "prob": 30.6,
-              "fair_american": "+226"
+              "prob": 13.7,
+              "fair_american": "+631"
             },
             "anytime_assist": {
-              "prob": 21.7,
-              "fair_american": "+362"
+              "prob": 9.3,
+              "fair_american": "+971"
             },
             "shots_over_25": {
-              "prob": 44.1,
-              "fair_american": "+127"
+              "prob": 7.7,
+              "fair_american": "+1204"
             }
           }
         ]
