@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-06T19:04:16.920601+00:00",
+    "generated_at": "2026-12-08T00:21:04.186800+00:00",
     "engine_status": "multisource_active",
     "fixture_count": 8
   },
@@ -581,9 +581,9 @@
       "home_emoji": "\ud83d\udc51",
       "away_emoji": "\ud83e\udd81",
       "home_score": 3,
-      "away_score": 0,
-      "status": "STATUS_SECOND_HALF",
-      "is_completed": false,
+      "away_score": 1,
+      "status": "STATUS_FULL_TIME",
+      "is_completed": true,
       "model_markets": {
         "home_xg": 1.82,
         "away_xg": 0.84,
@@ -694,9 +694,9 @@
       "home_emoji": "\ud83e\udd20",
       "away_emoji": "\u26bd",
       "home_score": 0,
-      "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
+      "away_score": 2,
+      "status": "STATUS_FULL_TIME",
+      "is_completed": true,
       "model_markets": {
         "home_xg": 1.11,
         "away_xg": 1.55,
@@ -806,10 +806,10 @@
       "away_color": "#0051BA",
       "home_emoji": "\ud83c\udfd4\ufe0f",
       "away_emoji": "\u26a1",
-      "home_score": 0,
-      "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
+      "home_score": 4,
+      "away_score": 2,
+      "status": "STATUS_FULL_TIME",
+      "is_completed": true,
       "model_markets": {
         "home_xg": 1.36,
         "away_xg": 1.3,
