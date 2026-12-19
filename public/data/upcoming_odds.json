@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-18T16:37:49.006167+00:00",
+    "generated_at": "2026-12-19T15:42:04.758312+00:00",
     "engine_status": "multisource_active",
     "fixture_count": 6
   },
@@ -580,10 +580,10 @@
       "away_color": "#0A2240",
       "home_emoji": "\ud83c\udfd4\ufe0f",
       "away_emoji": "\ud83c\udfa9",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
-      "status": "STATUS_SCHEDULED",
-      "is_completed": false,
+      "status": "STATUS_FULL_TIME",
+      "is_completed": true,
       "model_markets": {
         "home_xg": 1.0,
         "away_xg": 1.66,
