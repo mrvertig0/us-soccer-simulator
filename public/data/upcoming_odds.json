@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-30T19:17:36.712510+00:00",
+    "generated_at": "2026-12-31T18:26:58.384677+00:00",
     "engine_status": "multisource_active",
     "fixture_count": 6
   },
@@ -345,119 +345,6 @@
       }
     },
     {
-      "fixture_id": "espn_401934232",
-      "league": "NWSL",
-      "kickoff_iso": "2026-11-22T01:00Z",
-      "home_team": "Washington Spirit",
-      "away_team": "Kansas City Current",
-      "home_color": "#E31837",
-      "away_color": "#C8102E",
-      "home_emoji": "\ud83d\udc09",
-      "away_emoji": "\ud83c\udf0a",
-      "home_score": 1,
-      "away_score": 2,
-      "status": "STATUS_FULL_TIME",
-      "is_completed": true,
-      "model_markets": {
-        "home_xg": 1.93,
-        "away_xg": 0.73,
-        "moneyline": {
-          "home": {
-            "prob": 64.0,
-            "fair_american": "-178"
-          },
-          "draw": {
-            "prob": 23.8,
-            "fair_american": "+320"
-          },
-          "away": {
-            "prob": 12.2,
-            "fair_american": "+719"
-          }
-        },
-        "tie_no_bet": {
-          "home": {
-            "prob": 84.0,
-            "fair_american": "-524"
-          },
-          "away": {
-            "prob": 16.0,
-            "fair_american": "+524"
-          }
-        },
-        "totals": {
-          "over_1_5": {
-            "prob": 75.3,
-            "fair_american": "-305"
-          },
-          "under_1_5": {
-            "prob": 24.7,
-            "fair_american": "+305"
-          },
-          "over_2_5": {
-            "prob": 48.9,
-            "fair_american": "+104"
-          },
-          "under_2_5": {
-            "prob": 51.1,
-            "fair_american": "-104"
-          },
-          "over_3_5": {
-            "prob": 26.7,
-            "fair_american": "+275"
-          },
-          "under_3_5": {
-            "prob": 73.3,
-            "fair_american": "-275"
-          }
-        },
-        "spread": {
-          "home_minus_1_5": {
-            "prob": 39.4,
-            "fair_american": "+154"
-          },
-          "away_plus_1_5": {
-            "prob": 60.6,
-            "fair_american": "-154"
-          }
-        },
-        "player_props": [
-          {
-            "player_name": "Trinity Rodman",
-            "team": "Washington Spirit",
-            "anytime_goalscorer": {
-              "prob": 48.1,
-              "fair_american": "+108"
-            },
-            "anytime_assist": {
-              "prob": 42.9,
-              "fair_american": "+133"
-            },
-            "shots_over_25": {
-              "prob": 87.2,
-              "fair_american": "-682"
-            }
-          },
-          {
-            "player_name": "Key Attacker (Kan)",
-            "team": "Kansas City Current",
-            "anytime_goalscorer": {
-              "prob": 19.7,
-              "fair_american": "+408"
-            },
-            "anytime_assist": {
-              "prob": 13.6,
-              "fair_american": "+636"
-            },
-            "shots_over_25": {
-              "prob": 18.1,
-              "fair_american": "+452"
-            }
-          }
-        ]
-      }
-    },
-    {
       "fixture_id": "espn_401938605",
       "league": "USL Super League",
       "kickoff_iso": "2026-12-12T17:00Z",
@@ -571,113 +458,226 @@
       }
     },
     {
-      "fixture_id": "espn_401938809",
-      "league": "MLS",
-      "kickoff_iso": "2026-12-19T02:00Z",
-      "home_team": "Vancouver Whitecaps",
-      "away_team": "New England Revolution",
-      "home_color": "#00205B",
-      "away_color": "#0A2240",
-      "home_emoji": "\ud83c\udfd4\ufe0f",
-      "away_emoji": "\ud83c\udfa9",
-      "home_score": 1,
+      "fixture_id": "espn_401943800",
+      "league": "NWSL",
+      "kickoff_iso": "2027-02-12T03:00Z",
+      "home_team": "Angel City FC",
+      "away_team": "Washington Spirit",
+      "home_color": "#E17000",
+      "away_color": "#E31837",
+      "home_emoji": "\ud83d\udc7c",
+      "away_emoji": "\ud83d\udc09",
+      "home_score": 0,
       "away_score": 0,
-      "status": "STATUS_FULL_TIME",
-      "is_completed": true,
+      "status": "STATUS_SCHEDULED",
+      "is_completed": false,
       "model_markets": {
-        "home_xg": 1.0,
-        "away_xg": 1.66,
+        "home_xg": 0.83,
+        "away_xg": 1.83,
         "moneyline": {
           "home": {
-            "prob": 21.4,
-            "fair_american": "+368"
+            "prob": 15.3,
+            "fair_american": "+553"
           },
           "draw": {
-            "prob": 27.6,
-            "fair_american": "+262"
+            "prob": 25.5,
+            "fair_american": "+293"
           },
           "away": {
-            "prob": 51.0,
-            "fair_american": "-104"
+            "prob": 59.2,
+            "fair_american": "-145"
           }
         },
         "tie_no_bet": {
           "home": {
-            "prob": 29.5,
-            "fair_american": "+239"
+            "prob": 20.6,
+            "fair_american": "+387"
           },
           "away": {
-            "prob": 70.5,
-            "fair_american": "-239"
+            "prob": 79.4,
+            "fair_american": "-387"
           }
         },
         "totals": {
           "over_1_5": {
-            "prob": 75.7,
-            "fair_american": "-312"
+            "prob": 75.5,
+            "fair_american": "-308"
           },
           "under_1_5": {
-            "prob": 24.3,
-            "fair_american": "+312"
+            "prob": 24.5,
+            "fair_american": "+308"
           },
           "over_2_5": {
-            "prob": 49.3,
-            "fair_american": "+103"
+            "prob": 49.1,
+            "fair_american": "+104"
           },
           "under_2_5": {
-            "prob": 50.7,
-            "fair_american": "-103"
+            "prob": 50.9,
+            "fair_american": "-104"
           },
           "over_3_5": {
-            "prob": 27.1,
-            "fair_american": "+268"
+            "prob": 26.9,
+            "fair_american": "+272"
           },
           "under_3_5": {
-            "prob": 72.9,
-            "fair_american": "-268"
+            "prob": 73.1,
+            "fair_american": "-272"
           }
         },
         "spread": {
           "home_minus_1_5": {
-            "prob": 8.1,
-            "fair_american": "+1132"
+            "prob": 5.1,
+            "fair_american": "+1859"
           },
           "away_plus_1_5": {
-            "prob": 91.9,
-            "fair_american": "-1132"
+            "prob": 94.9,
+            "fair_american": "-1859"
           }
         },
         "player_props": [
           {
-            "player_name": "Key Attacker (Van)",
-            "team": "Vancouver Whitecaps",
+            "player_name": "Key Attacker (Ang)",
+            "team": "Angel City FC",
             "anytime_goalscorer": {
-              "prob": 25.9,
-              "fair_american": "+286"
+              "prob": 22.0,
+              "fair_american": "+354"
             },
             "anytime_assist": {
-              "prob": 18.1,
-              "fair_american": "+452"
+              "prob": 15.3,
+              "fair_american": "+554"
             },
             "shots_over_25": {
-              "prob": 32.3,
-              "fair_american": "+209"
+              "prob": 23.2,
+              "fair_american": "+331"
             }
           },
           {
-            "player_name": "Key Attacker (New)",
-            "team": "New England Revolution",
+            "player_name": "Trinity Rodman",
+            "team": "Washington Spirit",
             "anytime_goalscorer": {
-              "prob": 39.2,
-              "fair_american": "+155"
+              "prob": 46.3,
+              "fair_american": "+116"
             },
             "anytime_assist": {
-              "prob": 28.3,
-              "fair_american": "+254"
+              "prob": 41.2,
+              "fair_american": "+143"
             },
             "shots_over_25": {
-              "prob": 64.5,
-              "fair_american": "-181"
+              "prob": 84.8,
+              "fair_american": "-559"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fixture_id": "espn_401932555",
+      "league": "MLS",
+      "kickoff_iso": "2027-02-20T01:00Z",
+      "home_team": "Inter Miami CF",
+      "away_team": "FC Cincinnati",
+      "home_color": "#F7B5CD",
+      "away_color": "#F05A22",
+      "home_emoji": "\ud83e\udda9",
+      "away_emoji": "\ud83e\udd81",
+      "home_score": 0,
+      "away_score": 0,
+      "status": "STATUS_SCHEDULED",
+      "is_completed": false,
+      "model_markets": {
+        "home_xg": 3.3,
+        "away_xg": 0.3,
+        "moneyline": {
+          "home": {
+            "prob": 90.9,
+            "fair_american": "-1001"
+          },
+          "draw": {
+            "prob": 7.8,
+            "fair_american": "+1182"
+          },
+          "away": {
+            "prob": 1.3,
+            "fair_american": "+7698"
+          }
+        },
+        "tie_no_bet": {
+          "home": {
+            "prob": 98.6,
+            "fair_american": "-7089"
+          },
+          "away": {
+            "prob": 1.4,
+            "fair_american": "+7089"
+          }
+        },
+        "totals": {
+          "over_1_5": {
+            "prob": 86.2,
+            "fair_american": "-623"
+          },
+          "under_1_5": {
+            "prob": 13.8,
+            "fair_american": "+623"
+          },
+          "over_2_5": {
+            "prob": 65.7,
+            "fair_american": "-192"
+          },
+          "under_2_5": {
+            "prob": 34.3,
+            "fair_american": "+192"
+          },
+          "over_3_5": {
+            "prob": 41.6,
+            "fair_american": "+140"
+          },
+          "under_3_5": {
+            "prob": 58.4,
+            "fair_american": "-140"
+          }
+        },
+        "spread": {
+          "home_minus_1_5": {
+            "prob": 75.1,
+            "fair_american": "-302"
+          },
+          "away_plus_1_5": {
+            "prob": 24.9,
+            "fair_american": "+302"
+          }
+        },
+        "player_props": [
+          {
+            "player_name": "Lionel Messi",
+            "team": "Inter Miami CF",
+            "anytime_goalscorer": {
+              "prob": 71.5,
+              "fair_american": "-250"
+            },
+            "anytime_assist": {
+              "prob": 75.0,
+              "fair_american": "-300"
+            },
+            "shots_over_25": {
+              "prob": 99.7,
+              "fair_american": "-33170"
+            }
+          },
+          {
+            "player_name": "Key Attacker (FC )",
+            "team": "FC Cincinnati",
+            "anytime_goalscorer": {
+              "prob": 8.6,
+              "fair_american": "+1062"
+            },
+            "anytime_assist": {
+              "prob": 5.8,
+              "fair_american": "+1617"
+            },
+            "shots_over_25": {
+              "prob": 2.3,
+              "fair_american": "+4226"
             }
           }
         ]
